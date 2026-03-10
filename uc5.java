@@ -1,4 +1,4 @@
-public class uc05{
+public class uc5{
 	public static void main(String[] args){
 		String[] lines = {
 			String.join(" ","   ***   " , "   ***   " , "******   " , "  ***** "),

@@ -1,4 +1,4 @@
-public class uc06 {
+public class uc6 {
 	public static String[] getOPattern(){
 		return new String[]{
 			"   ***   ",
